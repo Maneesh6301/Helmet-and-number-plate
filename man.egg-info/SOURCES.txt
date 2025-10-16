@@ -1,6 +1,0 @@
-README.md
-setup.py
-man.egg-info/PKG-INFO
-man.egg-info/SOURCES.txt
-man.egg-info/dependency_links.txt
-man.egg-info/top_level.txt
